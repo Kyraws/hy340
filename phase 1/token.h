@@ -1,0 +1,167 @@
+enum token_enumerator {
+    IF_TOKEN,
+    ELSE_TOKEN,
+    WHILE_TOKEN,
+    FOR_TOKEN,
+    FUNCTION_TOKEN,
+    RETURN_TOKEN,
+    BREAK_TOKEN,
+    CONTINUE_TOKEN,
+    AND_TOKEN,
+    NOT_TOKEN,
+    OR_TOKEN,
+    LOCAL_TOKEN,
+    TRUE_TOKEN,
+    FALSE_TOKEN,
+    NIL_TOKEN,
+    ASSIGN_TOKEN,
+    PLUS_TOKEN,
+    MINUS_TOKEN,
+    MULTIPLY_TOKEN,
+    DIVIDE_TOKEN,
+    MODULO_TOKEN,
+    EQUALS_TOKEN,
+    NOT_EQUALS_TOKEN,
+    PLUS_PLUS_TOKEN,
+    MINUS_MINUS_TOKEN,
+    GREATER_THAN_TOKEN,
+    GREATER_EQUAL_TOKEN,
+    LESS_THAN_TOKEN,
+    LESS_EQUAL_TOKEN,
+    INTEGER_TOKEN,
+    REAL_TOKEN,
+    STRING_TOKEN,
+    SPACE_TOKEN,
+    NEWLINE_TOKEN,
+    LEFT_BRACE_TOKEN,
+    RIGHT_BRACE_TOKEN,
+    LEFT_BRACKET_TOKEN,
+    RIGHT_BRACKET_TOKEN,
+    LEFT_PARENTHESIS_TOKEN,
+    RIGHT_PARENTHESIS_TOKEN,
+    SEMICOLON_TOKEN,
+    COMMA_TOKEN,
+    FULLSTOP_TOKEN,
+    COLON_TOKEN,
+    DOUBLE_FULLSTOP_TOKEN,
+    DOUBLE_COLON_TOKEN,
+    ID_TOKEN,
+    LINE_COMMENT_TOKEN,
+    BLOCK_COMMENT_TOKEN,
+    UNKNOWN_TOKEN
+};
+//keywords
+#define IF_TOKEN           1
+#define ELSE_TOKEN         2
+#define WHILE_TOKEN        3
+#define FOR_TOKEN          4
+#define FUNCTION_TOKEN     5
+#define RETURN_TOKEN       6
+#define BREAK_TOKEN        7
+#define CONTINUE_TOKEN     8
+#define AND_TOKEN          9
+#define NOT_TOKEN          10
+#define OR_TOKEN           11
+#define LOCAL_TOKEN        12
+#define TRUE_TOKEN         13
+#define FALSE_TOKEN        14
+#define NIL_TOKEN          15
+
+//operators
+#define ASSIGN_TOKEN       16
+#define PLUS_TOKEN         17
+#define MINUS_TOKEN        18
+#define MULTIPLY_TOKEN     19
+#define DIVIDE_TOKEN       20
+#define MODULO_TOKEN       21
+#define EQUALS_TOKEN       22
+#define NOT_EQUALS_TOKEN   23
+#define PLUS_PLUS_TOKEN    24
+#define MINUS_MINUS_TOKEN  25
+#define GREATER_THAN_TOKEN 26
+#define GREATER_EQUAL_TOKEN 27
+#define LESS_THAN_TOKEN    28
+#define LESS_EQUAL_TOKEN   29
+
+#define INTEGER_TOKEN      30
+#define REAL_TOKEN         31
+
+#define STRING_TOKEN       32
+#define SPACE_TOKEN        33
+#define NEWLINE_TOKEN      34
+
+//panctuation
+#define LEFT_BRACE_TOKEN   35
+#define RIGHT_BRACE_TOKEN  36
+#define LEFT_BRACKET_TOKEN 37
+#define RIGHT_BRACKET_TOKEN 38
+#define LEFT_PARENTHESIS_TOKEN 39
+#define RIGHT_PARENTHESIS_TOKEN 40
+#define SEMICOLON_TOKEN    41
+#define COMMA_TOKEN        42
+#define FULLSTOP_TOKEN     43
+#define COLON_TOKEN        44
+#define DOUBLE_FULLSTOP_TOKEN 45
+#define DOUBLE_COLON_TOKEN 46
+
+#define ID_TOKEN           47
+
+//comment
+#define LINE_COMMENT_TOKEN 48
+#define BLOCK_COMMENT_TOKEN 49
+
+#define UNKNOWN_TOKEN      50
+
+
+const char* token_strings[] = {
+"IF",
+"ELSE",
+"WHILE",
+"FOR",
+"FUNCTION",
+"RETURN",
+"BREAK",
+"CONTINUE",
+"AND",
+"NOT",
+"OR",
+"LOCAL",
+"TRUE",
+"FALSE",
+"NIL",
+"ASSIGN",
+"PLUS",
+"MINUS",
+"MULTIPLY",
+"DIVIDE",
+"MODULO",
+"EQUALS",
+"NOT_EQUALS",
+"PLUS_PLUS",
+"MINUS_MINUS",
+"GREATER_THAN",
+"GREATER_EQUAL",
+"LESS_THAN",
+"LESS_EQUAL",
+"INTEGER",
+"REAL",
+"STRING",
+"SPACE",
+"NEWLINE",
+"LEFT_BRACE",
+"RIGHT_BRACE",
+"LEFT_BRACKET",
+"RIGHT_BRACKET",
+"LEFT_PARENTHESIS",
+"RIGHT_PARENTHESIS",
+"SEMICOLON",
+"COMMA",
+"FULLSTOP",
+"COLON",
+"DOUBLE_FULLSTOP",
+"DOUBLE_COLON",
+"ID",
+"LINE_COMMENT",
+"BLOCK_COMMENT",
+"UNKNOWN"
+};
